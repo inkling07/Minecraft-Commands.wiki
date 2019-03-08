@@ -1,0 +1,4 @@
+Set the coordinates:
+1. Press F3 for view it
+2. Copy and paste command on a command block
+3. Insert in … 
